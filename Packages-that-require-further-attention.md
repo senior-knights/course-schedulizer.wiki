@@ -21,3 +21,5 @@
 | runtypes | 6.7.0 | 7.0.4 | TBA |
 | typescript | 4.7.4 | 5.8.2 | TBA |
 | zustand | 3.4.2 | 5.0.3 | TBA |
+
+Additionally: @mui/styles became deprecated very recently.
