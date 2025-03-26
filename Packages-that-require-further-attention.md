@@ -1,8 +1,9 @@
 ***Note: This page is under construction. It will be updated with the corresponding bugs for each package shortly.***
-| Package | Working Version | Latest | Error Msg |
+| Package | Working Version | Latest | Error Msgs |
 | --- | --- | --- | --- |
 | @material-ui/core | N/A | Deprecated | None: It's Deprecated |
 | @material-ui/lab | N/A | Deprecated | None: It's Deprecated |
+| @mui/styles | N/A | Deprecated | None: It's Deprecated |
 | @types/lodash | 4.14.190 | 4.17.16 | TBA |
 | @hookform/resolvers | 1.3.8 | 4.1.3 | TBA |
 | @testing-library/jest-dom | 4.2.4 | 6.6.3 | TBA |
@@ -17,9 +18,6 @@
 | react-dom | 18.3.1 | 19.0.0 | TBA |
 | react-hook-form | 6.15.8 | 7.54.2 | TBA |
 | react-router-dom | 5.3.4 | 7.4.0 | TBA |
-| react-spring | 9.7.4 | 9.7.5 | TBA |
 | runtypes | 6.7.0 | 7.0.4 | TBA |
 | typescript | 4.7.4 | 5.8.2 | TBA |
 | zustand | 3.4.2 | 5.0.3 | TBA |
-
-Additionally: @mui/styles became deprecated very recently.
