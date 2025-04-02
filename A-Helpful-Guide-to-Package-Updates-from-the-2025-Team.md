@@ -2,7 +2,8 @@ Hello future team member!
 * You can run 'pnpm outdated' on the command line for a full list of packages that need updating. If there are any not on this list, they are probably minor versions that can be updated without a problem. If you try to update something and you get a new problem, add it to this page! 
 * Don't forget to **test everything thoroughly** before pushing it to GitHub. It is possible to create problems that change the program's behavior without generating error messages. 
 * The instructions to get started with migrating @material/ui to @mui are [here](https://mui.com/material-ui/migration/migration-v4/). This should be a priority because in the long term we don't want to keep using the deprecated version when the new version has already been identified and installed. 
-* Don't forget to delete the ***pnpm-lock.yaml*** or ***package-lock.json*** before running 'pnpm install' every time. DON'T delete ***packages.json***. If you do this by accident, it's ok: go to the VSCode version control panel and undo that (or use ctrl+z if your computer lets you).
+* Don't forget to delete the ***pnpm-lock.yaml*** or ***package-lock.json*** before running 'pnpm install' every time. 
+* DON'T delete ***packages.json***. If you do this by accident, it's ok: go to the VSCode version control panel and undo that (or use ctrl+z if your computer lets you).
 
 Good luck! I hope this is a valuable experience for you. It can be frustrating at times, but it's very important work, and untangling legacy code is a good skill to have!
 
