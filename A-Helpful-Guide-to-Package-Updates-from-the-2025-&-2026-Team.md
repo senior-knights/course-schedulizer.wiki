@@ -2,17 +2,15 @@ Hello future team member! Welcome to the wonderful world of versioning! I don't 
 
 * You can run 'pnpm outdated' on the command line for a full list of packages that need updating. If there are any not on this list, they are probably minor versions that can be updated without a problem. If you try to update something and you get a new problem, add it to this page! 
 * Don't forget to **test everything thoroughly** before pushing it to GitHub. It is possible to create problems that change the program's behavior without generating error messages. 
-* The instructions to get started with migrating @material/ui to @mui are [here](https://mui.com/material-ui/migration/migration-v4/). This should be a priority because in the long term we don't want to keep using the deprecated version when the new version has already been identified and installed. 
-* Don't forget to delete the ***pnpm-lock.yaml*** or ***package-lock.json*** before running 'pnpm install' every time. 
+* The instructions to update @mui packages are [here](https://mui.com/material-ui/migration/migration-v4/). 
+* Don't forget to delete the ***pnpm-lock.yaml*** or ***package-lock.json*** and ***node_modules*** folder before running 'pnpm install' every time. 
 * DON'T delete ***packages.json***. If you do this by accident, it's ok: go to the VSCode version control panel and undo the deletion (or use ctrl+z if your computer lets you).
+* For Typescript 7.0, ***baseURL***, ***target=es5***, ***downlevelIteration***, and ***moduleResolution=node10*** options are deprecated. Remove "ignoreDeprecations": "6.0" from tsconfig.json to view this information and further instructions for updating.  
 
 Good luck! I hope this is a valuable experience for you. It can be frustrating at times, but it's very important work, and untangling legacy code is a good skill to have!
 
 | Package | Working Version | Latest | Error Msgs |
 | --- | --- | --- | --- |
-| @material-ui/core | N/A | Deprecated | None: It's Deprecated |
-| @material-ui/lab | N/A | Deprecated | None: It's Deprecated |
-| @mui/styles | N/A | Deprecated | None: It's Deprecated (Functionalities in this package have probably been moved to @mui/styled-engine or @mui/core)|
 | @hookform/resolvers | 1.3.8 | 4.1.3 | <ol><li>"export 'set' (imported as 't') was not found in 'react-hook-form' (possible exports: Controller, FormProvider, appendErrors, get, transformToNestObject, useController, useFieldArray, useForm, useFormContext, useWatch)" (3 times in resolvers.mjs) </li><li>Resolver values are incompatible in AddNonTeachingLoadPopover.tsx and AddSectionPopover.tsx ("type 'undefined' is not assignable to type 'string'", "type 'string' is not assignabe to type 'number'")<ol><li>UPDATE: Dealing with the first type of error requires updating the package react-hook-form. As you can see further down this list, updating react-hook-form generates a variety of new problems. This package is no longer being updated during the Spring 2025 semester.</li></ol></li></ol> |
 | @testing-library/jest-dom | 4.2.4 | 6.6.3 | No errors when the program is compiled and run, but committing and pushing with this package updated causes GitHub tests to fail (see commits 05a12be8f9b8aee20b813f5febf6bf2b090e5a17, a71d86501d441a5769dfefec37dfba09e0f2237e, and 712914c82de03a4d24be55d00b52fe5f3da2b4cd). |
 | @types/react | 16.14.62 | 19.0.12 | <ol><li> "Property 'children' does not exist on type 'IntrinsicAttributes & AnimatedProps'" (Twice in AnimatedShowAndHide.tsx and once in Spring3DHover.tsx) </li><li> "TS7031: Binding element 'x' [and 'y' in a separate message] implicitly has an 'any' type." (from line 32 of Spring3DHover.tsx: "onMouseMove={({ clientX: x, clientY: y }) => {") </li><li> "Type '{ children: Element; }' has no properties in common with type 'IntrinsicAttributes'' (in Schedule.tsx and Tabs.tsx) </li><li> "Property 'defaultProps' does not exist on type 'ForwardRefExoticComponent<Omit<any, "ref"> & RefAttributes<unknown>>'" (in makeFC.tsx). </li><li> "Cannot find namespace 'JSX'. (in makeFC.tsx and utils.ts)"</li></ol>|
