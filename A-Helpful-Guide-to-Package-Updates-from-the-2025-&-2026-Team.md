@@ -6,7 +6,7 @@ Hello future team member! Welcome to the wonderful world of versioning! I don't 
 * Don't forget to delete the ***pnpm-lock.yaml*** or ***package-lock.json*** and ***node_modules*** folder before running 'pnpm install' every time. 
 * DON'T delete ***packages.json***. If you do this by accident, it's ok: go to the VSCode version control panel and undo the deletion (or use ctrl+z if your computer lets you).
 * For Typescript 7.0, ***baseURL***, ***target=es5***, ***downlevelIteration***, and ***moduleResolution=node10*** options are deprecated. Remove "ignoreDeprecations": "6.0" from tsconfig.json to view this information and further instructions for updating.  
-* Start with packages with small updates, then move to ones with larger updates. 
+* **Start with packages with small updates**, then move to ones with larger updates. 
 
 Good luck! I hope this is a valuable experience for you. It can be frustrating at times, but it's very important work, and untangling legacy code is a good skill to have!
 
